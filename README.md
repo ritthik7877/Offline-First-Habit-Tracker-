@@ -2,6 +2,10 @@
 
 Daymark is a mobile-first habit tracker built with React, TypeScript, Vite, Tailwind CSS, and IndexedDB. Habit data and daily check-offs are stored on your device. The current Today and Habits experience makes no backend or network requests to read or save habit data.
 
+## Live deployment
+
+Visit the production app: [https://offline-first-habit-tracker.vercel.app](https://offline-first-habit-tracker.vercel.app)
+
 > **Implementation status:** This repository currently contains the first app slice: local habit CRUD, daily completion, and the Today progress ring. Stats, background sync, PWA shell caching/install support, notifications, data import/export, and settings are not implemented yet.
 
 ## Features in this version
